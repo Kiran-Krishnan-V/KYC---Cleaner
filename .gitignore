@@ -1,0 +1,49 @@
+# --------------------
+# Python
+# --------------------
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.log
+
+# --------------------
+# Virtual Environment
+# --------------------
+venv/
+.env/
+
+# --------------------
+# OS / IDE
+# --------------------
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# --------------------
+# Image / Data folders
+# --------------------
+bck/
+test-images/
+profiles/
+profiles-back/
+*.jpg
+*.jpeg
+*.png
+*.bmp
+*.tiff
+*.webp
+
+# --------------------
+# Output / Results
+# --------------------
+blur_results.txt
+*.xlsx
+*.csv
+
+# --------------------
+# Temporary files
+# --------------------
+tmp/
+temp/
